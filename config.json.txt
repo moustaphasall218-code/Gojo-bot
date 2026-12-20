@@ -1,0 +1,20 @@
+{
+  "users": {
+    "788297317": {
+      "sudoList": [
+        "788297317@s.whatsapp.net",
+        "788297317@s.whatsapp.net"
+      ],
+      "tagAudioPath": "database/DigiX.mp3",
+      "antilink": true,
+      "response": true,
+      "autoreact": false,
+      "prefix": ".",
+      "reaction": "⚡",
+      "welcome": true,
+      "record": true,
+      "type": true,
+      "publicMode": false
+    }
+  }
+}
